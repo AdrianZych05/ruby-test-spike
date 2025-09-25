@@ -1,0 +1,14 @@
+<h1>page1</h1>
+<%= link_to 'home', root_path(message: 'hello home') %>
+
+<h2>
+    <%= @message %>
+</h2>
+
+<%= render 'forms/message-form' %>
+
+<ul>
+    <%= @allMessages.each do |msg| %>
+        <li><%= msg.message %></li>
+    <% end %>
+</ul>

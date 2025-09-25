@@ -1,0 +1,8 @@
+<%= form_with url: root_path, method: :update do%>
+    <%= label_tag :input, "New Message" %>
+    <%= text_field_tag :input %>
+
+    <%= label_tag :redirect, "where" %>
+    <%= select_tag :redirect, options_for_select(["page1_path", "root_path"]) %>
+    <%= submit_tag "Send" %>
+<% end %>
